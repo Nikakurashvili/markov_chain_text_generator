@@ -21,7 +21,7 @@ A Python program that generates random text using a Markov chain built from a `.
 
 # How to Run
 ```bash
-git clone https://github.com/Nikakurashvili/your-repository-name.git
+git clone https://github.com/Nikakurashvili/markov_chain_text_generator.git
 cd your-repository-name
 python markov.py
 ```
